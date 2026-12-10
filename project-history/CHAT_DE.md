@@ -154,3 +154,8 @@ Vor einer Fertigmeldung:
 - Nicht getestet / bekannte Einschränkungen:
 - Commit(s):
 ```
+
+### 2026-12-10 – Repobeats-Repository-Aktivität
+- Die bereitgestellte öffentliche Repository-Aktivitätsgrafik am Ende beider READMEs ergänzt (Commit `6fedde4b04bbe4e3926152c0f93b12586f04a640`). Kein App-Code, keine Speicherdaten oder Versionsangaben geändert.
+- Datenschutz: neuen Markdown-Abschnitt geprüft; nur öffentliche Embed-URL und Beschriftung, keine Gesundheitsmesswerte oder Zugangsdaten. Einbindung ausschließlich in der Repository-Dokumentation.
+- Prüfung: beide READMEs von main erneut abgerufen und auf den exakten ergänzten Abschnitt geprüft. Kein Build, keine visuelle Browserprüfung und keine GitHub-Pages-Deployment-Prüfung durchgeführt; App-Funktionalität unverändert.

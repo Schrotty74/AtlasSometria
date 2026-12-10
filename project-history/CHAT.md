@@ -155,3 +155,8 @@ Before reporting a change as complete:
 - Not tested / known limitations:
 - Commit(s):
 ```
+
+### 2026-12-10 – Repobeats repository activity
+- Added the supplied public repository activity SVG to the bottom of both READMEs (commit `6fedde4b04bbe4e3926152c0f93b12586f04a640`). No application code, storage or version changes.
+- Privacy: reviewed the new Markdown; it contains only the public embed URL and label, no health measurements or credentials. The embed is confined to repository documentation.
+- Verification: both README files retrieved from main and checked for the exact appended section. No build, browser rendering or GitHub Pages deployment test performed; application functionality was not changed.
