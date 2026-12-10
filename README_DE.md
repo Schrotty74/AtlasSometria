@@ -62,3 +62,7 @@ AtlasSometria besteht aus statischen Dateien (`index.html`, `styles.css`, `i18n.
 ## Lizenz
 
 Siehe [LICENSE](LICENSE).
+
+## Repo activity
+
+![Alt](https://repobeats.axiom.co/api/embed/0b52c3ef3ea62b3bec0c4cddd4babb3c1148fad7.svg "Repobeats analytics image")
